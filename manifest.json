@@ -1,0 +1,21 @@
+{
+  "repo": "gong3mokao-tts-2",
+  "norm_version": "v0.3",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "generated_at": "2026-12-09T07:39:24",
+  "bytes": 33225783,
+  "chapters": [
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19"
+  ],
+  "path_layout": "audio/<chapter_id>/<card_id>_<part>.mp3  (part ∈ q,a,k)",
+  "source": "gong3mokao chapter-decks.json (1630 cards × 3 parts)",
+  "bitrate": "16kbps CBR mp3 / mono / 24kHz"
+}
